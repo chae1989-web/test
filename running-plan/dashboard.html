@@ -467,14 +467,14 @@
 <section>
   <div class="section-title">오늘</div>
   <div class="today-card">
-    <div class="label">📅 오늘 계획 없음 — 2026-12-05</div>
-    <div class="workout-name">등록된 워크아웃 없음</div>
+    <div class="label">📅 오늘 계획 없음 — 2026-12-06</div>
+    <div class="workout-name">등록된 워크아웃 없음(비공식 수행 1건 있음)</div>
     <div class="today-stats">
-      <div class="stat"><div class="k">11/28~12/4주 최종</div><div class="v">실제 38.18km, ACWR 최종 0.86(안전 구간)</div></div>
-      <div class="stat"><div class="k">12/4 결과</div><div class="v">이지+스트라이드 미실시(FAIL) — 감기 관련 신규 워크아웃 없음, 일반 미실시로 판정</div></div>
-      <div class="stat"><div class="k">⚠️ 오늘 날씨</div><div class="v">낮~저녁 강한 비(최대92%) — 예보대로 확인</div></div>
+      <div class="stat"><div class="k">12/5 결과</div><div class="v">이지30+2x1km@4:06 비공식 수행 5.35km — 주의(반복 1/2만 완주)</div></div>
+      <div class="stat"><div class="k">12/6(오늘) 결과</div><div class="v">빌드업30min 비공식 수행 6.88km — 주의(2구간 HR171/179로 조기종료)</div></div>
+      <div class="stat"><div class="k">ACWR</div><div class="v">약 1.10(안전 구간) — 전날 추정 0.85보다 상향</div></div>
     </div>
-    <div class="today-note">새 주(12/5~12/11) 스케줄 확인 중 **오늘(12/5) 축소 판정세션이 캘린더에서 완전히 제거**돼 있음을 발견 — 워크아웃 자체는 라이브러리에 남아있고 신규 대체 워크아웃도 없어 사유는 불명(단순 휴식으로 추정, 사용자 수동 조정이므로 되돌리지 않음). 12/7도 미등록. 남은 주: 12/6 롱런60이지·12/8 NSM-S 축소taper v4·12/9 회복런5km·12/10 이지+스트라이드·12/11 10K 프라이머(12/13 이틀 전). **어제(12/4) 채점**: 활동 기록 없음 — 이지+스트라이드 미실시. 이번엔 감기 관련 신규 워크아웃이 생성된 흔적이 없어 일반 컨디셔닝 no-show로 판단 → **FAIL**(재배치 대상 아님). **11/28~12/4주 최종 정산**: 실제 38.18km, ACWR 최종 **0.86(안전 구간)**. 오늘은 계획된 세션이 없어 조정 판단 불필요. 날씨(서울) 재조회 — 오늘(토)은 낮~저녁 강한 비(최대92%)로 예보대로 확인, 세션이 없는 것과 날씨가 맞물린 것으로 보이나 인과 단정은 아님.</div>
+    <div class="today-note">`get_scheduled_workouts` 재확인 — **12/6 "롱런60이지"가 다시 캘린더에서 사라짐**(12/5 판정세션 제거와 동일한 패턴). 대신 12/7부터 신규 스케줄 확인(12/7 이지런40·12/8 이지30+2x1km@4:06[12/5와 동일 워크아웃 재배치, 전날 예상 NSM-S taper와 다름]·12/9 회복런5km·12/10 이지+스트라이드·12/11 10K프라이머). `get_workouts` 재조회로 **신규 워크아웃 "빌드업30min 4:20/4:10/4:05"(12/5 19:14 생성) 발견**. `get_activities_fordate`로 확인한 결과 **12/5·12/6 모두 캘린더엔 없었지만 실제로는 비공식 수행됨**: 12/5는 반복 1/2만 완주(HR최대161, 안전 여유 충분) → 주의, 12/6은 1구간 완주 후 2구간에서 자체 HR 임계값(165) 크게 초과(평균171·최고179)해 워크아웃 내장 규칙대로 3구간 생략·조기종료 → 주의. 이틀 연속 "신규 워크아웃 생성 당일/익일 비공식 수행" 패턴 — 사용자가 하루 단위로 직접 세션을 설계·수행 중인 것으로 보임(사유는 단정하지 않음). 둘 다 공식 계획이 없던 날이라 FAIL 판정·동적 조정 대상 아님. 오늘 컨디션: HRV/수면 데이터 없음, 공식 계획도 없어 조정 판단 불필요. **ACWR 재계산**: chronic 40.97(불변) 기준 acute = 12/5·6 실적(12.23km) + 12/7~11 계획(32.7km) = 44.93km → **약 1.10(안전 구간)**, 미등록 처리됐던 날에 실적/확정 계획이 채워지며 전날 추정(0.85)보다 상향.</div>
   </div>
 </section>
 
@@ -483,68 +483,69 @@
   <div class="weather-strip">
     <div class="weather-tile">
       <div class="t">09:00</div>
-      <div class="temp">6°</div>
-      <div class="hum">습도 77%</div>
-      <div class="rain">☔ 22%</div>
+      <div class="temp">10°</div>
+      <div class="hum">습도 91%</div>
+      <div class="rain">☔ 25%</div>
     </div>
     <div class="weather-tile">
       <div class="t">12:00</div>
-      <div class="temp">7°</div>
-      <div class="hum">습도 86%</div>
-      <div class="rain">☔ 83%</div>
+      <div class="temp">11°</div>
+      <div class="hum">습도 84%</div>
+      <div class="rain">☔ 23%</div>
     </div>
     <div class="weather-tile">
       <div class="t">15:00</div>
-      <div class="temp">7°</div>
-      <div class="hum">습도 93%</div>
-      <div class="rain">☔ 92%</div>
+      <div class="temp">12°</div>
+      <div class="hum">습도 80%</div>
+      <div class="rain">☔ 21%</div>
     </div>
     <div class="weather-tile">
       <div class="t">18:00</div>
-      <div class="temp">8°</div>
-      <div class="hum">습도 93%</div>
-      <div class="rain">☔ 85%</div>
+      <div class="temp">11°</div>
+      <div class="hum">습도 82%</div>
+      <div class="rain">☔ 21%</div>
     </div>
   </div>
-  <p class="weather-note">⚠️ 낮~저녁 강한 비(최대92%) — 오늘 계획이 없는 것과 맞물려 다행히 영향 없음.</p>
+  <p class="weather-note">패치성 비가 하루 종일 약하게 이어짐(21~53%, 최고12°C) — 오늘 계획된 세션이 없어 영향 없음.</p>
 </section>
 
 <section>
   <div class="section-title">이번주 일정</div>
   <div class="week-summary">
     <div class="box">
-      <div class="k">지난주(11/28~12/4) 최종 누적</div>
-      <div class="v">38.18km<span class="sep">·</span>ACWR 0.86</div>
+      <div class="k">실제 누적(12/5~오늘)</div>
+      <div class="v">12.2km<span class="sep">·</span>1h06m</div>
+      <div class="note">* 12/5·12/6 모두 캘린더 미등록, 비공식 수행분</div>
     </div>
     <div class="box">
-      <div class="k">이번 주(12/5~11) 계획</div>
-      <div class="v">약 34.8km(추정)</div>
-      <div class="note">* ACWR≈0.85(안전 구간 하단, 저부하). 12/5·7 미등록(사용자 수동 조정) — 12/13 레이스 8일 전 테이퍼 흐름으로 보임, 위험 신호 아님</div>
+      <div class="k">이번 주(12/5~11) 계획 합계</div>
+      <div class="v">32.7km</div>
+      <div class="note">* 시간 기반 세션은 페이스 존 중간값으로 거리 추정. 미등록일(12/5·6)은 0 처리 — ACWR 산출시엔 실적 반영(≈1.10, 안전 구간)</div>
     </div>
   </div>
   <div class="week-list">
-    <div class="day-row is-today">
-      <div class="stripe type-easy"></div>
-      <div class="day-date">12/05<span class="dow">토</span><span class="today-tag">오늘</span></div>
-      <div class="day-workout"><div class="name">⚠️ 계획 없음</div><div class="target">축소 판정세션이 캘린더에서 제거됨(사유 불명)</div></div>
-      <span class="chip preplan">미정</span>
+    <div class="day-row is-past">
+      <div class="stripe type-subt"></div>
+      <div class="day-date">12/05<span class="dow">토</span></div>
+      <div class="day-workout"><div class="name">이지30+2x1km@4:06(비공식)</div><div class="target">5.35km·반복 1/2만 완주, HR최대161</div></div>
+      <span class="chip score warn">주의</span>
     </div>
-    <div class="day-row">
-      <div class="stripe type-tide"></div>
-      <div class="day-date">12/06<span class="dow">일</span></div>
-      <div class="day-workout"><div class="name">롱런 60min 이지</div><div class="target">4:55-5:15/km·약 11.8km</div></div>
-      <span class="chip long">예정</span>
+    <div class="day-row is-today">
+      <div class="stripe type-subt"></div>
+      <div class="day-date">12/06<span class="dow">일</span><span class="today-tag">오늘</span></div>
+      <div class="day-workout"><div class="name">빌드업30min 4:20/4:10/4:05(비공식)</div><div class="target">6.88km·2구간 HR171/179로 조기종료</div></div>
+      <span class="chip score warn">주의</span>
     </div>
     <div class="day-row">
       <div class="stripe type-easy"></div>
       <div class="day-date">12/07<span class="dow">월</span></div>
-      <div class="day-workout"><div class="name">계획 없음</div><div class="target">미등록(휴식)</div></div>
-      <span class="chip preplan">미정</span>
+      <div class="day-workout"><div class="name">이지런 40min (HR≤145)</div><div class="target">약 6.9km 목표</div></div>
+      <span class="chip easy">예정</span>
     </div>
     <div class="day-row">
       <div class="stripe type-subt"></div>
       <div class="day-date">12/08<span class="dow">화</span></div>
-      <div class="day-workout"><div class="name">NSM-S 축소(3min×5) taper v4</div><div class="target">페이스 4:12-4:16/km·5세트</div></div>
+      <div class="day-workout"><div class="name">이지30min + 2x1km @4:06</div><div class="target">12/5와 동일 워크아웃 재배치·약 9.2km</div></div>
       <span class="chip subt">예정</span>
     </div>
     <div class="day-row">
@@ -556,49 +557,49 @@
     <div class="day-row">
       <div class="stripe type-easy"></div>
       <div class="day-date">12/10<span class="dow">목</span></div>
-      <div class="day-workout"><div class="name">이지 30min + 스트라이드 4×100m</div><div class="target">약 6.0km 목표</div></div>
+      <div class="day-workout"><div class="name">이지 30min + 스트라이드 4×100m</div><div class="target">약 5.5km 목표</div></div>
       <span class="chip easy">예정</span>
     </div>
     <div class="day-row">
       <div class="stripe type-subt"></div>
       <div class="day-date">12/11<span class="dow">금</span></div>
-      <div class="day-workout"><div class="name">10K 프라이머 2x1km @4:03 + 스트라이드</div><div class="target">12/13 10K 이틀 전, 약 4.5km</div></div>
+      <div class="day-workout"><div class="name">10K 프라이머 2x1km @4:03 + 스트라이드</div><div class="target">12/13 10K 이틀 전, 약 6.1km</div></div>
       <span class="chip subt">예정</span>
     </div>
   </div>
-  <p style="font-size:11.5px;color:var(--text-faint);margin-top:8px;">※ <b>11/28~12/4주 최종</b>: 11/28 양호, 11/29 양호, 11/30·12/1 감기 휴식, 12/2 복귀(주의), 12/3 양호, 12/4 미실시(FAIL) — 실제 38.18km, ACWR 최종 0.86(안전 구간). <b>🎯 12/13 10K 재시도(sub-40) 레이스가 8일 앞으로</b> — 이번 주는 12/5·7 미등록으로 자연스러운 테이퍼 흐름, ACWR 0.85(저부하, 위험 아님).</p>
+  <p style="font-size:11.5px;color:var(--text-faint);margin-top:8px;">※ 12/5·12/6 모두 캘린더엔 계획 없었으나 비공식으로 수행(둘 다 주의 — 12/5 반복 미완주, 12/6 자체 HR임계 초과로 조기종료). 12/6 "롱런60이지"는 다시 캘린더에서 사라짐, 12/8은 전날 예상(NSM-S taper)과 다르게 교체. <b>🎯 12/13 10K 재시도(sub-40) 레이스가 7일 앞으로</b> — ACWR 약 1.10(안전 구간), 전날 추정(0.85)보다 상향.</p>
 </section>
 
 <section>
   <div class="section-title">주간 날씨 (서울)</div>
   <div class="weekly-weather">
     <div class="ww-tile is-today">
-      <div class="d">토 12/05<br>오늘·계획없음</div>
-      <div class="range">8°<span class="lo">/5°</span></div>
-      <div class="rain2">☔ 22~92%</div>
-      <div class="desc">⚠️ 낮~저녁 강한 비(최대92%)</div>
+      <div class="d">일 12/06<br>오늘·계획없음</div>
+      <div class="range">12°<span class="lo">/9°</span></div>
+      <div class="rain2">☔ 21~53%</div>
+      <div class="desc">패치성 비가 하루 종일 약하게</div>
     </div>
     <div class="ww-tile">
-      <div class="d">일 12/06<br>롱런60이지</div>
-      <div class="range">12°<span class="lo">/8°</span></div>
-      <div class="rain2">☔ 23~30%</div>
-      <div class="desc">패치성 비가 하루 종일 간간이</div>
-    </div>
-    <div class="ww-tile">
-      <div class="d">월 12/07<br>계획없음</div>
+      <div class="d">월 12/07<br>이지런40min</div>
       <div class="range">11°<span class="lo">/9°</span></div>
-      <div class="rain2">☔ 24~75%</div>
-      <div class="desc">가벼운 이슬비·약한 비가 하루 종일 섞임</div>
+      <div class="rain2">☔ 21~76%</div>
+      <div class="desc">낮에 가벼운 비(최대76%)</div>
+    </div>
+    <div class="ww-tile">
+      <div class="d">화 12/08<br>이지30+2x1km</div>
+      <div class="range">9°<span class="lo">/7°</span></div>
+      <div class="rain2">☔ 45~67%</div>
+      <div class="desc">하루 종일 가벼운 이슬비</div>
     </div>
   </div>
-  <p class="weather-note">⚠️ 오늘(토)은 낮~저녁 강한 비(최대92%) — 계획이 없는 날이라 영향 없음. 내일(일, 롱런60이지)은 패치성 비가 간간이 섞이는 수준(최고12°C). 모레(월)는 미등록 휴식일이나 하루 종일 가벼운 이슬비·약한 비가 이어진다.</p>
+  <p class="weather-note">오늘(일)은 패치성 비가 약하게 종일 이어짐(최고12°C) — 계획 없는 날. 내일(월, 이지런40)은 낮에 가벼운 비(최대76%). 모레(화, 이지30+2x1km)는 하루 종일 가벼운 이슬비(45~67%).</p>
 </section>
 
 <section>
   <div class="section-title">훈련 부하 (ACWR)</div>
   <div class="acwr-card">
     <p class="acwr-caption">급성:만성 부하비 = 이번 주 볼륨 ÷ 최근 4주 평균 볼륨. 초록 밴드(0.8–1.3)가 안전 구간, 점선이 고위험 기준(1.5)</p>
-    <svg class="acwr-chart" viewBox="0 0 600 200" role="img" aria-label="주간 ACWR 추이, 11/9주(레이스 주) 최종 1.04(안전 구간), 11/21주(복귀 주) 최종 0.71(안전 구간 하단, 저부하), 11/28주(감기 회복 주) 최종 0.86(안전 구간), 12/5주 신규 추정 0.85(안전 구간 하단, 저부하)">
+    <svg class="acwr-chart" viewBox="0 0 600 200" role="img" aria-label="주간 ACWR 추이, 11/9주(레이스 주) 최종 1.04(안전 구간), 11/21주(복귀 주) 최종 0.71(안전 구간 하단, 저부하), 11/28주(감기 회복 주) 최종 0.86(안전 구간), 12/5주 진행중 약 1.10(안전 구간)">
       <rect x="40" y="46.25" width="540" height="43.75" fill="var(--success-tint)" />
       <line x1="40" y1="160" x2="580" y2="160" stroke="var(--border)" stroke-width="1" />
       <line x1="40" y1="27.5" x2="580" y2="27.5" stroke="var(--miss)" stroke-width="1" stroke-dasharray="4 4" opacity="0.6" />
@@ -616,11 +617,11 @@
       <text x="310" y="78" text-anchor="middle" class="acwr-bar-label" fill="var(--success)">0.86</text>
       <text x="310" y="178" text-anchor="middle" class="acwr-axis-label" fill="var(--text-faint)">11/28</text>
 
-      <rect x="388" y="85.64" width="60" height="74.36" rx="3" fill="var(--text-faint)" />
-      <text x="418" y="79" text-anchor="middle" class="acwr-bar-label" fill="var(--text-faint)">0.85</text>
+      <rect x="388" y="63.77" width="60" height="96.23" rx="3" fill="var(--success)" />
+      <text x="418" y="57" text-anchor="middle" class="acwr-bar-label" fill="var(--success)">1.10</text>
       <text x="418" y="178" text-anchor="middle" class="acwr-axis-label" fill="var(--text-faint)">12/5</text>
     </svg>
-    <p class="weather-note" style="margin-top:2px;"><b>🏁 11/9주(HM 레이스 주) 최종 1.04(안전 구간)</b> — 레이스 당일 페이스 붕괴로 볼륨이 추정보다 줄어 오히려 안전권 안착. <b>11/21주(복귀 주) 최종 0.71(안전 구간 하단, 저부하)</b> — 11/23·24 2연속 미실시 영향, 위험 신호는 아님. <b>🤒 11/28주(감기 회복 주) 최종 0.86(안전 구간)</b> — 감기로 며칠 쉬었지만 안전권 안착. <b>12/5주 신규 추정 0.85(안전 구간 하단, 저부하)</b> — 12/13 10K 재시도 레이스를 앞두고 자연스러운 테이퍼 흐름.</p>
+    <p class="weather-note" style="margin-top:2px;"><b>🏁 11/9주(HM 레이스 주) 최종 1.04(안전 구간)</b> — 레이스 당일 페이스 붕괴로 볼륨이 추정보다 줄어 오히려 안전권 안착. <b>11/21주(복귀 주) 최종 0.71(안전 구간 하단, 저부하)</b> — 11/23·24 2연속 미실시 영향, 위험 신호는 아님. <b>🤒 11/28주(감기 회복 주) 최종 0.86(안전 구간)</b> — 감기로 며칠 쉬었지만 안전권 안착. <b>12/5주 진행중 약 1.10(안전 구간)</b> — 12/5·6 비공식 수행분과 확정된 계획 반영, 전날 추정(0.85)보다 상향.</p>
   </div>
 </section>
 
@@ -632,6 +633,6 @@
   <span><i class="dot" style="background:var(--warn)"></i>주의·경고</span>
   <span><i class="dot" style="background:var(--miss)"></i>FAIL</span>
 </div>
-<p style="font-size:11.5px;color:var(--text-faint);font-style:italic;margin-top:10px;">※ 🏁 11/15 하프마라톤 완주(1:40:00, 경고) 이후 11/21~27 복귀 주간 최종 0.71(저부하), 11/28~12/4주(감기 회복 포함) 최종 0.86(안전 구간). 🎯 12/13 10K 재시도(sub-40) 레이스가 8일 앞으로 — 12/5주는 ACWR 0.85(저부하)로 자연스러운 테이퍼 흐름. 평가 등급은 %가 아닌 심박(HR) 기반 양호/주의/경고/FAIL 기준(runner.joseons.com 참고)으로 판정됩니다.</p>
+<p style="font-size:11.5px;color:var(--text-faint);font-style:italic;margin-top:10px;">※ 🏁 11/15 하프마라톤 완주(1:40:00, 경고) 이후 11/21~27 복귀 주간 최종 0.71(저부하), 11/28~12/4주(감기 회복 포함) 최종 0.86(안전 구간). 🎯 12/13 10K 재시도(sub-40) 레이스가 7일 앞으로 — 12/5주는 ACWR 약 1.10(안전 구간)로 진행중. 평가 등급은 %가 아닌 심박(HR) 기반 양호/주의/경고/FAIL 기준(runner.joseons.com 참고)으로 판정됩니다.</p>
 
 <footer>running-plan/plan.md 기준 자동 생성 · 10K B레이스 10/18 · 10K A 11/1 · HM 11/15 · 10K 재시도 12/13</footer>
