@@ -462,19 +462,19 @@
 <p class="eyebrow">Running Plan · NSM 베이스 도입</p>
 <h1>러닝 대시보드</h1>
 <div class="route-rule"></div>
-<p class="week-range"><b>2026-12-12~12-18</b> · 🏁 하프마라톤 완주 · 🎯 12/13 10K 재시도 레이스 내일!</p>
+<p class="week-range"><b>2026-12-12~12-18</b> · 🏁 하프마라톤 완주 · 🏁 12/13 10K 재시도 레이스 오늘!</p>
 
 <section>
   <div class="section-title">오늘</div>
   <div class="today-card">
-    <div class="label">📅 오늘 — 2026-12-12</div>
-    <div class="workout-name">이지 25min + 스트라이드 4×100m</div>
+    <div class="label">🏁 오늘 — 2026-12-13 — 10K 재시도 레이스 당일</div>
+    <div class="workout-name">워크아웃 미등록 (전략은 사용자 본인 판단)</div>
     <div class="today-stats">
-      <div class="stat"><div class="k">12/11 결과</div><div class="v">10K프라이머 정상 수행 5.74km — 양호(2차 1km 4:06.4, 플랜B 하한 근접)</div></div>
-      <div class="stat"><div class="k">12/5~11주 최종</div><div class="v">실제 38.75km, ACWR 최종 0.95(안전 구간)</div></div>
-      <div class="stat"><div class="k">🏁 레이스</div><div class="v">내일(12/13) 10K 재시도! 당일 워크아웃은 아직 미등록</div></div>
+      <div class="stat"><div class="k">12/12 결과</div><div class="v">이지25+스트라이드 정상 수행 5.15km — 양호(평균HR129)</div></div>
+      <div class="stat"><div class="k">오늘 날씨(아침 06-09시)</div><div class="v">3°C·습도72-74%·강수확률20-21%, 흐림 — 레이스하기 괜찮은 조건</div></div>
+      <div class="stat"><div class="k">참고</div><div class="v">레이스 당일 워크아웃·전략 미등록 — 자동화가 임의로 만들지 않음</div></div>
     </div>
-    <div class="today-note">`get_activities_fordate(12/11)` 확인 — **어제 10K프라이머 정상 수행**("트레드밀 러닝" 자동기록), 5.74km·32.60min·평균HR131bpm. 1km×2 페이스 4:14.3/4:06.4(둘 다 4:05 하한 준수, 2차가 플랜B 하한에 근접), 스트라이드 4×100m 완주 → **양호**. **12/5~12/11주 최종 정산**: 12/5~11 실제 합 **38.75km**, chronic 40.97 기준 ACWR 최종 **0.95(안전 구간)**. `get_scheduled_workouts`(12/12~18) 확인 — **12/12만 등록(이지25+스트라이드), 12/13 레이스 당일을 포함해 그 이후는 전혀 미등록**(레이스 당일·레이스 후 계획은 예년처럼 사용자가 가까운 시점에 직접 추가할 가능성 — 자동화가 임의로 생성하지 않음). 오늘 컨디션: HRV·수면 데이터 없음 — 이미 가벼운 테이퍼 세션이라 조정 불필요. **새 chronic**=[(43.52+33.23+38.18+38.75)/4=38.42](가장 오래된 주 제거, 12/5주 추가). 새 주 acute는 12/12만 등록(약 4.7km)이라 **ACWR 수치화 불가능한 수준으로 정보 부족**(레이스 당일·이후 계획이 아직 없어서이지 실제 저부하가 아님 — 수치를 위험 없음으로 해석하지 말 것).</div>
+    <div class="today-note">`get_activities_fordate(12/12)` 확인 — **어제 이지25min+스트라이드4x100m 정상 수행**: 5.15km·28.57min·평균HR129bpm·11랩, volume_ratio 1.14·HR캡 준수 → **양호**. `get_scheduled_workouts`(12/13~19) 확인 — **전혀 등록된 워크아웃 없음**. `get_workouts` 재조회 — 신규 레이스 당일 워크아웃 생성 없음. **레이스 당일이라 자동화가 임의로 워크아웃을 생성하거나 전략을 제안하지 않음** — 참가 여부·페이싱 모두 사용자 본인 판단 영역, 사실만 문서화. 오늘 컨디션: HRV·수면 데이터 없음. 날씨(서울) 재조회 — 아침(06-09시) 3°C·습도72-74%·강수확률20-21%·흐림으로 춥지 않고 비 가능성도 낮아 레이스하기 괜찮은 조건.</div>
   </div>
 </section>
 
@@ -482,31 +482,31 @@
   <div class="section-title">오늘 날씨 (서울)</div>
   <div class="weather-strip">
     <div class="weather-tile">
+      <div class="t">06:00</div>
+      <div class="temp">3°</div>
+      <div class="hum">습도 74%</div>
+      <div class="rain">☔ 21%</div>
+    </div>
+    <div class="weather-tile">
       <div class="t">09:00</div>
-      <div class="temp">0°</div>
-      <div class="hum">습도 78%</div>
-      <div class="rain">☔ 9%</div>
+      <div class="temp">3°</div>
+      <div class="hum">습도 72%</div>
+      <div class="rain">☔ 20%</div>
     </div>
     <div class="weather-tile">
       <div class="t">12:00</div>
-      <div class="temp">3°</div>
-      <div class="hum">습도 56%</div>
-      <div class="rain">☔ 6%</div>
+      <div class="temp">5°</div>
+      <div class="hum">습도 66%</div>
+      <div class="rain">☔ 17%</div>
     </div>
     <div class="weather-tile">
       <div class="t">15:00</div>
-      <div class="temp">5°</div>
-      <div class="hum">습도 46%</div>
-      <div class="rain">☔ 10%</div>
-    </div>
-    <div class="weather-tile">
-      <div class="t">18:00</div>
-      <div class="temp">4°</div>
-      <div class="hum">습도 56%</div>
+      <div class="temp">7°</div>
+      <div class="hum">습도 61%</div>
       <div class="rain">☔ 14%</div>
     </div>
   </div>
-  <p class="weather-note">새벽 영하 근접(0°C) 후 낮엔 맑음(최대18%) — 가벼운 테이퍼 세션에 쌀쌀하니 보온 유의.</p>
+  <p class="weather-note">🏁 레이스 아침 기준(06-09시) 3°C·흐림·강수확률20% 내외 — 춥지 않고 비 가능성도 낮아 레이스하기 괜찮은 조건.</p>
 </section>
 
 <section>
@@ -518,20 +518,20 @@
     </div>
     <div class="box">
       <div class="k">이번 주(12/12~18) 계획</div>
-      <div class="v">약 4.7km(12/12만 등록)</div>
+      <div class="v">5.15km(12/12 실적, 그 외 미등록)</div>
       <div class="note">* 12/13 레이스 당일·이후는 전혀 미정 — 사용자가 추가하는 대로 반영</div>
     </div>
   </div>
   <div class="week-list">
-    <div class="day-row is-today">
+    <div class="day-row is-past">
       <div class="stripe type-easy"></div>
-      <div class="day-date">12/12<span class="dow">토</span><span class="today-tag">오늘</span></div>
-      <div class="day-workout"><div class="name">이지 25min + 스트라이드 4×100m</div><div class="target">약 4.7km 목표</div></div>
-      <span class="chip easy">예정</span>
+      <div class="day-date">12/12<span class="dow">토</span></div>
+      <div class="day-workout"><div class="name">이지 25min + 스트라이드 4×100m</div><div class="target">5.15km·평균HR129</div></div>
+      <span class="chip score success">양호</span>
     </div>
-    <div class="day-row">
+    <div class="day-row is-today">
       <div class="stripe type-subt"></div>
-      <div class="day-date">12/13<span class="dow">일</span></div>
+      <div class="day-date">12/13<span class="dow">일</span><span class="today-tag">오늘</span></div>
       <div class="day-workout"><div class="name">🏁 10K 재시도 레이스</div><div class="target">당일 워크아웃 아직 미등록</div></div>
       <span class="chip preplan">미정</span>
     </div>
@@ -573,25 +573,25 @@
   <div class="section-title">주간 날씨 (서울)</div>
   <div class="weekly-weather">
     <div class="ww-tile is-today">
-      <div class="d">토 12/12<br>오늘·이지25+스트라이드</div>
-      <div class="range">5°<span class="lo">/0°</span></div>
-      <div class="rain2">☔ 6~18%</div>
-      <div class="desc">새벽 영하 근접, 낮엔 맑음</div>
-    </div>
-    <div class="ww-tile">
-      <div class="d">일 12/13<br>🏁 10K 레이스!</div>
-      <div class="range">8°<span class="lo">/2°</span></div>
-      <div class="rain2">☔ 8~21%</div>
-      <div class="desc">비 적고 구름 많음 — 레이스하기 괜찮은 날씨</div>
+      <div class="d">일 12/13<br>🏁 오늘·10K 레이스!</div>
+      <div class="range">7°<span class="lo">/2°</span></div>
+      <div class="rain2">☔ 14~21%</div>
+      <div class="desc">흐림, 비 적음 — 레이스하기 괜찮은 날씨</div>
     </div>
     <div class="ww-tile">
       <div class="d">월 12/14<br>계획없음</div>
-      <div class="range">8°<span class="lo">/3°</span></div>
-      <div class="rain2">☔ 8~25%</div>
-      <div class="desc">비 적고 구름 많음, 비슷한 수준</div>
+      <div class="range">7°<span class="lo">/4°</span></div>
+      <div class="rain2">☔ 14~27%</div>
+      <div class="desc">비슷한 수준, 새벽에 패치성 비</div>
+    </div>
+    <div class="ww-tile">
+      <div class="d">화 12/15<br>계획없음</div>
+      <div class="range">6°<span class="lo">/3°</span></div>
+      <div class="rain2">☔ 13~20%</div>
+      <div class="desc">흐림, 비 적음</div>
     </div>
   </div>
-  <p class="weather-note">오늘(토, 이지25+스트라이드)은 새벽 영하 근접(0°C) 후 낮엔 맑음. <b>🏁 내일(일) 12/13 레이스 당일은 최저2°C·최고8°C, 비 적음(최대21%)으로 대체로 레이스하기 괜찮은 날씨.</b> 모레(월)도 비슷한 수준.</p>
+  <p class="weather-note">🏁 오늘(일) 레이스 당일은 최저2°C·최고7°C, 흐림·비 적음(최대21%)으로 대체로 레이스하기 괜찮은 날씨. 내일(월)·모레(화)도 비슷한 수준.</p>
 </section>
 
 <section>
@@ -616,11 +616,11 @@
       <text x="310" y="71" text-anchor="middle" class="acwr-bar-label" fill="var(--success)">0.95</text>
       <text x="310" y="178" text-anchor="middle" class="acwr-axis-label" fill="var(--text-faint)">12/5</text>
 
-      <rect x="388" y="149.30" width="60" height="10.70" rx="3" fill="var(--text-faint)" opacity="0.5" />
-      <text x="418" y="143" text-anchor="middle" class="acwr-bar-label" fill="var(--text-faint)">0.12*</text>
+      <rect x="388" y="148.63" width="60" height="11.37" rx="3" fill="var(--text-faint)" opacity="0.5" />
+      <text x="418" y="142" text-anchor="middle" class="acwr-bar-label" fill="var(--text-faint)">0.13*</text>
       <text x="418" y="178" text-anchor="middle" class="acwr-axis-label" fill="var(--text-faint)">12/12</text>
     </svg>
-    <p class="weather-note" style="margin-top:2px;"><b>11/21주(복귀 주) 최종 0.71(안전 구간 하단, 저부하)</b> — 11/23·24 2연속 미실시 영향, 위험 신호는 아님. <b>🤒 11/28주(감기 회복 주) 최종 0.86(안전 구간)</b> — 감기로 며칠 쉬었지만 안전권 안착. <b>🎯 12/5주(10K 재시도 빌드업) 최종 0.95(안전 구간)</b> — 12/9 미실시 1건 외엔 대체로 양호. <b>12/12주 0.12*</b> — 12/12만 등록돼 낮게 보이나, 12/13 레이스 당일·이후 계획이 아직 없어서이지 실제 저부하가 아님(수치를 위험 없음으로 해석하지 말 것, 등록되는 대로 재계산).</p>
+    <p class="weather-note" style="margin-top:2px;"><b>11/21주(복귀 주) 최종 0.71(안전 구간 하단, 저부하)</b> — 11/23·24 2연속 미실시 영향, 위험 신호는 아님. <b>🤒 11/28주(감기 회복 주) 최종 0.86(안전 구간)</b> — 감기로 며칠 쉬었지만 안전권 안착. <b>🎯 12/5주(10K 재시도 빌드업) 최종 0.95(안전 구간)</b> — 12/9 미실시 1건 외엔 대체로 양호. <b>12/12주 0.13*</b> — 12/12만 등록돼 낮게 보이나, 12/13 레이스 당일·이후 계획이 아직 없어서이지 실제 저부하가 아님(수치를 위험 없음으로 해석하지 말 것, 등록되는 대로 재계산).</p>
   </div>
 </section>
 
@@ -632,6 +632,6 @@
   <span><i class="dot" style="background:var(--warn)"></i>주의·경고</span>
   <span><i class="dot" style="background:var(--miss)"></i>FAIL</span>
 </div>
-<p style="font-size:11.5px;color:var(--text-faint);font-style:italic;margin-top:10px;">※ 🏁 11/15 하프마라톤 완주(1:40:00, 경고) 이후 11/21~27 복귀 주간 최종 0.71(저부하), 11/28~12/4주(감기 회복 포함) 최종 0.86(안전 구간), 12/5~11주(10K 재시도 빌드업) 최종 0.95(안전 구간). 🏁 12/13 10K 재시도(sub-40) 레이스가 내일! 레이스 당일·이후 계획은 아직 미등록. 평가 등급은 %가 아닌 심박(HR) 기반 양호/주의/경고/FAIL 기준(runner.joseons.com 참고)으로 판정됩니다.</p>
+<p style="font-size:11.5px;color:var(--text-faint);font-style:italic;margin-top:10px;">※ 🏁 11/15 하프마라톤 완주(1:40:00, 경고) 이후 11/21~27 복귀 주간 최종 0.71(저부하), 11/28~12/4주(감기 회복 포함) 최종 0.86(안전 구간), 12/5~11주(10K 재시도 빌드업) 최종 0.95(안전 구간). 🏁 12/13 10K 재시도(sub-40) 레이스가 오늘! 레이스 당일·이후 계획은 아직 미등록. 평가 등급은 %가 아닌 심박(HR) 기반 양호/주의/경고/FAIL 기준(runner.joseons.com 참고)으로 판정됩니다.</p>
 
 <footer>running-plan/plan.md 기준 자동 생성 · 10K B레이스 10/18 · 10K A 11/1 · HM 11/15 · 10K 재시도 12/13</footer>
